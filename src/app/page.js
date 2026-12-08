@@ -1,38 +1,32 @@
-import Emergency from "@/components/emergency/page";
+import SectionComponent from "@/components/SectionComponent/page";
 import Image from "next/image";
 import { cacheLife } from "next/cache";
+import NewsletterComponent from "@/components/NewsletterComponent/page";
+import GridComponent from "@/components/GridComponent/page";
 
 
 
 
-const response = await fetch("http://localhost:4000/api/v1/adoptsections"
+const response = await fetch("http://localhost:4000/api/v1/abouts"
 );
+if (!response.ok) {
+  throw new error("failed to get data")
+}
 const data = await response.json();
 console.log(data);
 
-export default async function Home() {
+export default function Home() {
 
   return (
-    <div className="">
-      <main className="">
-        <section className="hero">
-
-          <div className="hero__container">
-            <h1>{data[0].title}</h1>
-            <p>{data[0].content}</p>
-          </div>
-          <figure>
-            <Image className=""
-              src={data[0].asset.url}
-              alt="Next.js logo"
-              width={100}
-              height={20}
-              priority />
-          </figure>
-
-        </section>
-        <Emergency />
-      </main>
-    </div>
+    <>
+      {/* <SectionComponent sectionData={data} index={0} sectionClass={"hero"} /> */}
+      <SectionComponent index={0} sectionClass={"hero"} />
+      <ul className="about__container">
+        <GridComponent gridData={data} />
+      </ul>
+      <NewsletterComponent />
+      {/* <SectionComponent sectionData={data} index={2} sectionClass={"emergency"} /> */}
+      <SectionComponent index={2} sectionClass={"emergency"} />
+    </>
   );
 }
