@@ -1,0 +1,8 @@
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(1, 1fr);
+    // column-count: 3;
+    // column-width: 25vw;
+    gap: 8px;
+}
