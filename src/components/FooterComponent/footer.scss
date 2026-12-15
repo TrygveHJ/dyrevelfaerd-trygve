@@ -1,0 +1,25 @@
+.footer {
+    background-color: var(--color-primary);
+    color: var(--text-light);
+    padding-block-end: 2rem;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+
+    &__heading,
+    &__link {
+        color: var(--text-light);
+    }
+
+    &__heading {
+        font-size: 1.25rem;
+        font-weight: 600;
+        margin-block: 1.25rem;
+    }
+
+
+
+    &__small {
+        align-self: self-end;
+    }
+}
