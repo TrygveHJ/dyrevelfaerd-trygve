@@ -6,8 +6,6 @@ import Image from 'next/image';
 
 export default function ShowAnimals({ animalsData, showAll }) {
     const [showMore, setShowMore] = useState(false)
-    // const [toggleAll, setToggleAll] = useState(showAll)
-    let allAnimals = showAll
     function handleClick() {
         setShowMore((current) => !current)
     }
@@ -17,15 +15,15 @@ export default function ShowAnimals({ animalsData, showAll }) {
             <ul className="animal">
 
                 {animalsData && animalsData.map((animal, index) => {
-                    if (allAnimals = true) {
+                    if (showAll) {
                         return (
                             <li key={animal.id} className='animal__item'>
-                                <Image className="animal__image"
+                                {animal.asset?.url && <Image className="animal__image"
                                     src={animal.asset.url}
                                     alt="smiel"
-                                    width={100}
-                                    height={20}
-                                />
+                                    width={animal.asset.width}
+                                    height={animal.asset.height}
+                                />}
                                 <h3 className='animal__name'>{animal.name}</h3>
                                 <p className='animal__text'>{animal.description}</p>
                             </li>
@@ -39,8 +37,8 @@ export default function ShowAnimals({ animalsData, showAll }) {
                                     <Image className="animal__image"
                                         src={animal.asset.url}
                                         alt="smiel"
-                                        width={100}
-                                        height={20}
+                                        width={animal.asset.width}
+                                        height={animal.asset.height}
                                     />
                                     <h3 className='animal__name'>{animal.name}</h3>
                                     <p className='animal__text'>{animal.description}</p>
@@ -55,9 +53,8 @@ export default function ShowAnimals({ animalsData, showAll }) {
                                 <Image className="animal__image"
                                     src={animal.asset.url}
                                     alt="smiel"
-                                    width={100}
-                                    height={20}
-                                    priority />
+                                    width={animal.asset.width}
+                                    height={animal.asset.height} />
                                 <h3 className='animal__name'>{animal.name}</h3>
                                 <p className='animal__text'>{animal.description}</p>
                             </li>
