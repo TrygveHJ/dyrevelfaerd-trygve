@@ -6,3 +6,31 @@
     // column-width: 25vw;
     gap: 8px;
 }
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    background-color: var(--color-secondary);
+    border-radius: 15px;
+
+    &__container {
+        padding: 1rem;
+    }
+
+    &__heading {
+        font-size: 2rem;
+        font-weight: 700;
+    }
+
+
+    &__figure {
+        width: 50%;
+    }
+
+    &__img {
+        object-fit: cover;
+        max-width: 100%;
+        border-top-right-radius: 15px;
+        border-bottom-right-radius: 15px;
+    }
+}
