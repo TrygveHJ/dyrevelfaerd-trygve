@@ -1,13 +1,60 @@
-.hero {
+.emergency {
+    display: flex;
+    justify-content: space-between;
+    background-color: var(--color-primary);
+    border-radius: 15px;
+
+    &__container {
+        padding: 1rem;
+    }
+
+    &__heading {
+        font-size: 2rem;
+        font-weight: 700;
+        color: var(--text-light);
+    }
+
+    &__text {
+        color: var(--text-light);
+    }
+
+
+    // &__figure {
+    //     width: 50%;
+    // }
+
     &__img {
-        // temp width
-        max-width: 250px;
+        object-fit: cover;
+        max-width: 100%;
+        border-top-right-radius: 15px;
+        border-bottom-right-radius: 15px;
     }
 }
 
-.emergency {
+.adopt {
+    display: flex;
+    justify-content: space-between;
+    background-color: var(--color-secondary);
+    border-radius: 15px;
+
+    &__container {
+        padding: 1rem;
+    }
+
+    &__heading {
+        font-size: 2rem;
+        font-weight: 700;
+
+    }
+
+    &__figure {
+        width: 50%;
+    }
+
     &__img {
-        // temp width
-        max-width: 250px;
+        object-fit: cover;
+        max-width: 100%;
+        border-top-right-radius: 15px;
+        border-bottom-right-radius: 15px;
     }
 }

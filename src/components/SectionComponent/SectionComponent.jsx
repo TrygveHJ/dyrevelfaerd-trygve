@@ -3,6 +3,7 @@
 import Image from 'next/image'
 import React from 'react'
 import "./section.scss"
+import { maxSize } from 'zod';
 
 
 
@@ -10,6 +11,8 @@ export default async function SectionComponent({ index, sectionClass }) {
     const response = await fetch("http://localhost:4000/api/v1/adoptsections"
     );
     const data = await response.json();
+    // console.log(data);
+
 
     return (
         <section className={sectionClass}>
@@ -22,8 +25,8 @@ export default async function SectionComponent({ index, sectionClass }) {
                 <Image className={sectionClass + '__img'}
                     src={data[index].asset.url}
                     alt="smiel"
-                    width={100}
-                    height={20}
+                    width={data[index].asset.width}
+                    height={data[index].asset.height}
                 />
             </figure>
 
