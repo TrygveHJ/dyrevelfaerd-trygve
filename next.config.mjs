@@ -14,7 +14,7 @@ const nextConfig = {
       },
       // new URL('http://localhost:4000/file-bucket/**')
     ],
-    // dangerouslyAllowLocalIP: true,
+    dangerouslyAllowLocalIP: true,
   },
   turbopack: {
     rules: {
