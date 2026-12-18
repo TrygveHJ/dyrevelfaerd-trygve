@@ -1,7 +1,15 @@
 .newsletter {
     padding: 2rem;
     background-color: var(--color-secondary);
+    display: flex;
+    justify-content: space-between;
 
+    &__form {
+        display: flex;
+        gap: 1rem;
+        padding-inline-end: 1rem;
+        align-items: center;
+    }
 
     &__input {
         background-color: white;

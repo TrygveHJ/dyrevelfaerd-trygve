@@ -21,8 +21,10 @@ export default function NewsletterComponent() {
 
     return (
         <section className='newsletter'>
-            <h2 className='newsletter__heading'>Tilmeld dig vores nyhedsbrev</h2>
-            <p className='newsletter__text'>Få inspiration og nyheder om dyrevelfærd og vores arbejde, direkte i din indbakke.</p>
+            <div className='newsletter__container'>
+                <h2 className='newsletter__heading'>Tilmeld dig vores nyhedsbrev</h2>
+                <p className='newsletter__text'>Få inspiration og nyheder om dyrevelfærd og vores arbejde, direkte i din indbakke.</p>
+            </div>
             <form action={formAction} className='newsletter__form' name='newsletter'>
                 <div>
 
