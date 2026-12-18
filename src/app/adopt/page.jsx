@@ -15,7 +15,7 @@ export default async function AdoptPage() {
     return (
         <>
             <SectionComponent index={2} sectionClass={"adopt"} />
-            <div>AdoptPage</div>
+            <h1>Dyr hos os</h1>
             <NewsletterComponent />
 
             <ShowAnimals animalsData={data} showAll={false} />

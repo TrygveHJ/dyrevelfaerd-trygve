@@ -15,11 +15,11 @@ export default async function VolunteerPage() {
     <>
       <SectionComponent index={1} sectionClass={"emergency"} />
       <h2>Bliv Frivillig</h2>
-      <ul className="about__container">
+      <ul className="grid">
         <GridComponent gridData={data} />
       </ul>
 
-      <SectionComponent index={2} sectionClass={"emergency"} />
+      <SectionComponent index={2} sectionClass={"adopt"} />
     </>
   )
 }
